@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrialsCalendars//MWTA//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MWTA 2027
+BEGIN:VEVENT
+UID:mwta-2027-0227@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:NE\, Nehawka - The Monkey Run
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Two Day Ute Cup Style Event\nDoes not count towards series poin
+ ts\nSee flyer for more info\nRock Riders Quarry - Nehawka\, NE\nMore info 
+ @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0320@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:NE\, Nehawka - Youth Trials
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Signup - 9:30 a.m. Riders Out - 10 a.m.\nTrials Master: #1 Dad'
+ s\nRock Riders Quarry - Nehawka\, NE\nMore info @ https://www.mwta-trials.
+ com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0321@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:NE\, Nehawka - Trials
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Signup - 8:30 - 9:30 a.m. Riders Out - 10:00 a.m.\nTrials Maste
+ r: Terry Thompson\nRock Riders Quarry - Nehawka\, NE\nMore info @ https://
+ www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0403@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:NE\, Nehawka - Youth Trial & Trials School
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Trials School hosted by Steve Clark\nYouth Trials: Signup - 9:3
+ 0 a.m. Riders Out - 10 a.m.\nTrials Master: #1 Dad's\nRock Riders Quarry -
+  Nehawka\, NE\nMore info @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0404@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:NE\, Nehawka - Trials
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Signup - 8:30 - 9:30 a.m. Late signup - 9:45 a.m. Riders Out - 
+ 10:00 a.m.\nTrials Master: Sean Zornes\nRock Riders Quarry - Nehawka\, NE\
+ nMore info @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0501@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NE\, Nehawka - Trials & Youth Trials #CRTC
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:See Flyer for Full Details & Start Times\nTrials Master: Jess K
+ empkes\nYouth Trials: See Flyer\nRock Riders Quarry - Nehawka\, NE\nMore i
+ nfo @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0502@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:NE\, Nehawka - Trials #CRTC
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:See Flyer for Full Details & Start Times\nTrials Master: Aaron 
+ Regan\nRock Riders Quarry - Nehawka\, NE\nMore info @ https://www.mwta-tri
+ als.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0605@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:NE\, Alma - Youth Trials
+LOCATION:11096 NE-89\, Alma\, NE
+DESCRIPTION:Signup - 3:30 p.m. Riders Out - 4:00 p.m.\nTrials Master: Jesse
+  Wessels\n11096 NE-89\, Alma\, NE\nMore info @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0606@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:NE\, Alma - Trials
+LOCATION:11096 NE-89\, Alma\, NE
+DESCRIPTION:Signup - 8:30 - 9:30 a.m. Late signup - 9:45 a.m. Riders Out - 
+ 10:00 a.m.\nTrials Master: Jesse Wessels\n11096 NE-89\, Alma\, NE\nMore in
+ fo @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0731@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:NE\, Nehawka - Youth Trials
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Signup - 9:30 a.m. Riders Out - 10 a.m.\nTrials Master: #1 Dad'
+ s\nRock Riders Quarry - Nehawka\, NE\nMore info @ https://www.mwta-trials.
+ com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0801@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:NE\, Nehawka - Trials
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Signup - 8:30 - 9:30 a.m. Late signup - 9:45 a.m. Riders Out - 
+ 10:00 a.m.\nTrials Master: Mark Scholting\nRock Riders Quarry - Nehawka\, 
+ NE\nMore info @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0911@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:NE\, Nehawka - Youth Trial & Trials School
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Trials School: Youth - 11:00 a.m. Adults - 1:00 p.m.\nHosted by
+  Steve Clark\nYouth Trials: Signup - 9:30 a.m. Riders Out - 10 a.m.\nTrial
+ s Master: #1 Dad's\nRock Riders Quarry - Nehawka\, NE\nMore info @ https:/
+ /www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-0912@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:NE\, Nehawka - Trials
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Signup - 8:30 - 9:30 a.m. Late signup - 9:45 a.m. Riders Out - 
+ 10:00 a.m.\nTrials Master: John Spevak\nRock Riders Quarry - Nehawka\, NE\
+ nMore info @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-1002@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:NE\, Nehawka - Cornhusker Cup & Youth Trials
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:See Flyer for Full Details & Start Times\nYouth Trials: See Fly
+ er\nTrials Master: Jim Plasek\nRock Riders Quarry - Nehawka\, NE\nMore inf
+ o @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-1003@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:NE\, Nehawka - Cornhusker Cup
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:See Flyer for Full Details & Start Times\nTrials Master: Jeremy
+  Fink\nRock Riders Quarry - Nehawka\, NE\nMore info @ https://www.mwta-tri
+ als.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-1106@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:NE\, Nehawka - Youth Trials
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Signup - 9:30 a.m. Riders Out - 10 a.m.\nLast Youth Event of Ye
+ ar\nTrials Master: #1 Dad's\nRock Riders Quarry - Nehawka\, NE\nMore info 
+ @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-1107@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:NE\, Nehawka - Trials
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Signup - 8:30 - 9:30 a.m. Late signup - 9:45 a.m. Riders Out - 
+ 10:00 a.m.\nTrials Master: Steve Clark\nRock Riders Quarry - Nehawka\, NE\
+ nMore info @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+BEGIN:VEVENT
+UID:mwta-2027-1205@trialscalendars
+DTSTAMP:20261220T140000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:NE\, Nehawka - Trials
+LOCATION:40.845903\, -96.051350
+DESCRIPTION:Signup - 8:30 - 9:30 a.m. Late signup - 9:45 a.m. Riders Out - 
+ 10:00 a.m.\nTrials Master: Dylan Clark\nRock Riders Quarry - Nehawka\, NE\
+ nMore info @ https://www.mwta-trials.com
+CONTACT:MWTA
+X-TEAMUP-WHO:MWTA
+END:VEVENT
+END:VCALENDAR
